@@ -1,0 +1,10 @@
+Django>=5.2,<6.0
+djangorestframework>=3.16
+djangorestframework-simplejwt>=5.4
+django-cors-headers>=4.6
+django-filter>=24.3
+psycopg[binary]>=3.2
+python-decouple>=3.8
+openai>=1.59
+Pillow>=11.0
+gunicorn>=23.0

@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700;800&display=swap');
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: #F0F4F8;
+  color: #0F172A;
+  -webkit-font-smoothing: antialiased;
+  min-height: 100vh;
+}
+h1, h2, h3, h4 { font-family: 'Space Grotesk', 'Inter', sans-serif; letter-spacing: -.02em; }
+
+input, select, textarea, button {
+  font-family: inherit;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgba(100,116,139,.3); border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: rgba(100,116,139,.5); }
+
+/* Animations */
+@keyframes fadeIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes spin   { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+@keyframes pulse  { 0%,100% { opacity: 1; } 50% { opacity: .55; } }
+
+.fade-in { animation: fadeIn .35s cubic-bezier(.22,.68,0,1.2) both; }
+.fade-in-d1 { animation-delay: .05s; }
+.fade-in-d2 { animation-delay: .1s; }
+.fade-in-d3 { animation-delay: .15s; }
+.fade-in-d4 { animation-delay: .2s; }
+.fade-in-d5 { animation-delay: .25s; }
+.spin { animation: spin .9s linear infinite; }
+.pulse { animation: pulse 1.6s ease-in-out infinite; }
+
+/* Spinner helper */
+.spinner {
+  display: inline-block;
+  width: 36px; height: 36px;
+  border-radius: 50%;
+  border: 3px solid #E2E8F0;
+  border-top-color: #2563EB;
+  animation: spin .8s linear infinite;
+}
+
+/* Shadow utility */
+.shadow-card { box-shadow: 0 1px 3px rgba(15,23,42,0.05), 0 1px 2px rgba(15,23,42,0.04); }
+.shadow-hover { transition: box-shadow .2s, transform .2s; }
+.shadow-hover:hover { box-shadow: 0 4px 16px rgba(15,23,42,0.08); transform: translateY(-1px); }

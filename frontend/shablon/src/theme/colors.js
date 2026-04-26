@@ -1,0 +1,15 @@
+export const C = {
+  sidebar: "#1E3A8A",
+  primary: "#2563EB",
+  success: "#10B981",
+  warning: "#F59E0B",
+  danger: "#EF4444",
+  bg: "#F0F4F8",
+  card: "#FFFFFF",
+  border: "#D1D9E6",
+  borderLight: "#E8EDF5",
+  headerBg: "#EEF2F8",
+  textPrimary: "#0F172A",
+  textMuted: "#64748B",
+  textLight: "#94A3B8",
+};
